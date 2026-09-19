@@ -9,4 +9,4 @@ antidote load
 autoload -Uz compinit
 compinit
 
-command -v starship >/dev/null && eval "$(starship init zsh)"
+eval "$(starship init zsh)"

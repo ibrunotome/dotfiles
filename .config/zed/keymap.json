@@ -1,0 +1,16 @@
+// Zed keymap
+//
+// For information on binding keys, see the Zed
+// documentation: https://zed.dev/docs/key-bindings
+//
+// To see the default key bindings run `zed: open default keymap`
+// from the command palette.
+[
+  {
+    "bindings": {
+      "cmd-1": "project_panel::Toggle",
+      "cmd-2": "terminal_panel::Toggle",
+      "cmd-3": "git_panel::Toggle"
+    }
+  },
+]

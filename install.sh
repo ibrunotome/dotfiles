@@ -46,7 +46,8 @@ mkdir -p ~/.config
 
 cp .zshrc ~/.zshrc
 cp .zsh_plugins.txt ~/.zsh_plugins.txt
-cp starship.toml ~/.config/starship.toml
+cp -R .config/. ~/.config/
+
 terraform -install-autocomplete
 
 echo "Done."
