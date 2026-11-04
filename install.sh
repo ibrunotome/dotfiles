@@ -19,6 +19,7 @@ brew install \
   direnv \
   gh \
   go \
+  hugo \
   kubectl \
   oci-cli \
   php \
