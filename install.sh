@@ -26,6 +26,7 @@ brew install \
   rust \
   starship \
   hashicorp/tap/terraform \
+  uv \
   vite-plus \
   wget
 
