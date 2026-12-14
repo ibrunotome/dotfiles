@@ -21,6 +21,7 @@ brew install \
   go \
   hugo \
   kubectl \
+  mole \
   oci-cli \
   php \
   rust \
