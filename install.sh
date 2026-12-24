@@ -13,6 +13,7 @@ brew update
 
 brew install \
   antidote \
+  awscli \
   bun \
   cloud-sql-proxy \
   composer \
@@ -24,7 +25,7 @@ brew install \
   mole \
   oci-cli \
   php \
-  rust \
+  rtk-ai/tap/rtk \
   starship \
   hashicorp/tap/terraform \
   uv \
@@ -32,17 +33,22 @@ brew install \
   wget
 
 brew install --cask \
+  anki \
+  chatgpt \
   codex \
   dropbox \
   firefox \
   homebrew/cask-fonts/font-jetbrains-mono-nerd-font \
   google-chrome \
-  google-cloud-sdk \
+  gcloud-cli \
   orbstack \
   paw \
   sizzy \
+  slack \
   spotify \
+  tableplus \
   telegram \
+  temurin \
   zed
 
 mkdir -p ~/.config
@@ -50,6 +56,8 @@ mkdir -p ~/.config
 cp .zshrc ~/.zshrc
 cp .zsh_plugins.txt ~/.zsh_plugins.txt
 cp -R .config/. ~/.config/
+
+curl -fsSL https://laravel.com/install.sh | sh
 
 terraform -install-autocomplete
 
